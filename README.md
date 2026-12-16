@@ -59,11 +59,11 @@ Free is a real working tier. The difference is mostly capacity.
 
 Start on Free and upgrade the first time the limit stops you mid-thought. Pricing changes often, so check [claude.com/pricing](https://claude.com/pricing). If you do go Pro, [my referral link](https://claude.ai/referral/X0jtHxAOEA) throws a small thank-you my way. Feel free to ignore it.
 
-### 1.3 Turn on network egress (do this in a browser)
+### 1.3 Check network access (do this in a browser)
 
-One setting is easy to miss. **Allow network egress** lets Claude's code environment reach the internet to install libraries: a plotting package, a PDF parser, whatever the job needs. Without it, most data work fails. Turn it on.
+One setting is easy to miss. On personal plans, Claude's code environment can already install libraries from approved package sources: a plotting package, a PDF parser, whatever the job needs. **Allow network egress** goes further and lets that code reach other sites, for example to download a dataset. Turn it on when a job needs outside data.
 
-**Where:** [claude.ai](https://claude.ai) in a web browser, then **Settings**, then **Capabilities**, then scroll to the **very bottom** of the page. The phone app doesn't show this setting at all; set it once in a browser and it applies to your whole account, phone included.
+**Where:** [claude.ai](https://claude.ai) in a web browser, then **Settings**, then **Capabilities**, then scroll to the **very bottom** of the page. The phone app doesn't show this setting at all; set it once in a browser and it applies to your whole account, phone included. On a university or team plan, an administrator controls it, and it may be off.
 
 The security warning next to the setting isn't boilerplate: code that reaches the internet installs software written by strangers, and a token pasted into that chat could in principle be sent somewhere. That's why Part 5 nags about rotating tokens. Have a look at what Claude proposes before approving, the way you'd skim a script a student emailed you.
 
@@ -596,7 +596,7 @@ Full documentation: [code.claude.com/docs](https://code.claude.com/docs).
 
 ## Troubleshooting
 
-**Claude cannot install a package, or a data-analysis step fails.** Network egress is off. Turn it on in a browser: **Settings > Capabilities**, very bottom of the page ([Part 1.3](#13-turn-on-network-egress-do-this-in-a-browser)). The phone app doesn't show this setting.
+**Claude cannot install a package, or cannot download data.** On a personal plan, installs from approved package sources should work; for any other site, turn on network egress in a browser: **Settings > Capabilities**, very bottom of the page ([Part 1.3](#13-check-network-access-do-this-in-a-browser)). The phone app doesn't show this setting. On a university or team plan, ask your administrator.
 
 **Claude built something different from what you meant.** You didn't ask it to ask. Add "Ask me any questions before you start" and run it again.
 

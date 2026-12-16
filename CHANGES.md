@@ -1,5 +1,14 @@
 # Changes
 
+## 2026-12-16
+
+- Part 1.3 and the matching troubleshooting entry brought up to date:
+  personal plans now install packages from approved sources by default,
+  so Allow network egress is only needed to reach other sites; on
+  university and team plans an administrator controls it. Source: the
+  Help Center article "Create and edit files with Claude". The PDF has
+  not been rebuilt.
+
 ## 2026-08-23
 
 - Corrected the Google console navigation in 3.4: the menu path is
